@@ -1,0 +1,13 @@
+{
+  "name": "checkpoint_mongoose_and_nodejs_vs_mongodb",
+  "version": "1.0.0",
+  "description": "Checkpoint for Mongoose and MongoDB integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "mongoose": "^8.0.0"
+  }
+}
